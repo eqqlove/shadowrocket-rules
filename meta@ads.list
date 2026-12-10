@@ -1,0 +1,7 @@
+# Source: https://github.com/MetaCubeX/meta-rules-dat/tree/meta
+# Converted from MRS to Shadowrocket rule-set text. See the bundled LICENSE.
+DOMAIN-SUFFIX,analytics.facebook.com
+DOMAIN-SUFFIX,facebookads.com
+DOMAIN-SUFFIX,graph-fallback.instagram.com
+DOMAIN-SUFFIX,graph.instagram.com
+DOMAIN-SUFFIX,pixel.facebook.com
